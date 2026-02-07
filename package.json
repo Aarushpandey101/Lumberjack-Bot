@@ -1,0 +1,19 @@
+{
+  "name": "minecraft-lumberjack-bot",
+  "version": "1.0.0",
+  "description": "A Mineflayer bot for Render",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "mineflayer": "latest",
+    "mineflayer-pathfinder": "latest",
+    "mineflayer-collectblock": "latest",
+    "mineflayer-pvp": "latest",
+    "mineflayer-auto-eat": "latest",
+    "mineflayer-tool": "latest",
+    "vec3": "latest",
+    "express": "latest"
+  }
+}
